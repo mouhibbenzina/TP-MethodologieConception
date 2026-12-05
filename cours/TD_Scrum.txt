@@ -1,0 +1,47 @@
+1. CONTEXTE ET ACTEURS DU PROJET
+
+* Objectif : Gérer les inscriptions des enseignants et des étudiants dans une école[cite: 1].
+
+* Acteurs (basés sur le diagramme de cas d'utilisation)[cite: 1] :
+
+- Enseignant : Sélectionne les cours qu'il souhaite dispenser.
+
+- Étudiant : Remplit sa fiche d'enregistrement pédagogique.
+
+- Scolarité : Gère la création du catalogue et l'affectation finale.
+
+- Système de facturation : Reçoit les données une fois la sélection validée.
+
+2. LES RÔLES SCRUM DANS CE PROJET
+
+* Product Owner (PO) : La scolarité (définition des règles métier : seuils de 5 à 30 étudiants par cours, priorités).
+
+* Scrum Master (SM) : Garant du respect de la méthode Agile et facilitateur.
+
+* Équipe de Développement : Les développeurs qui créent les écrans et l'algorithme d'affectation.
+
+3. PRODUCT BACKLOG (EXEMPLES DE USER STORIES)
+
+* US1 : En tant qu'enseignant, je veux accéder au système pour indiquer mes choix de cours afin de participer au catalogue[cite: 1].
+
+* US2 : En tant que scolarité, je veux créer le catalogue des cours une fois tous les enseignants affectés[cite: 1].
+
+* US3 : En tant qu'étudiant, je veux remplir ma fiche d'enregistrement en choisissant 4 cours + 2 cours de secours[cite: 1].
+
+* US4 : En tant que système, je veux exécuter l'affectation automatique et supprimer les cours de moins de 5 étudiants[cite: 1].
+
+* US5 : En tant qu'étudiant, je veux imprimer mon listing pour vérifier mes cours affectés[cite: 1].
+
+* US6 : En tant que système, je veux transmettre les choix validés au système de facturation[cite: 1].
+
+4. PLANIFICATION DES SPRINTS (EXEMPLE)
+
+* Sprint 1 : Module Enseignants & Catalogue (Saisie des cours dispensés)[cite: 1].
+
+* Sprint 2 : Module Inscription Étudiants (Formulaire de choix 4+2)[cite: 1].
+
+* Sprint 3 : Moteur d'Affectation (Algorithme, vérification des seuils [min 5, max 30] et édition des listings)[cite: 1].
+
+* Sprint 4 : Validation & Facturation (Interface avec le système de facturation)[cite: 1].
+
+==================================================
